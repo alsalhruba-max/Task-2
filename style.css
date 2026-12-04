@@ -7,10 +7,10 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    /* إنشاء خلفية متدرجة بألوان داكنة */
+
     background: linear-gradient(-45deg, #0f2027, #203a43, #2c5364, #1a1a2e);
     background-size: 400% 400%;
-    /* تشغيل الأنيميشن للخلفية */
+
     animation: gradientBG 15s ease infinite;
     color: #ffffff; 
 }
@@ -23,13 +23,13 @@ body {
 }
 
 .form-container {
-    /* لون أبيض شفاف مع تأثير ضبابي */
+ 
     background: rgba(255, 255, 255, 0.1);
-    backdrop-filter: blur(10px); /* تأثير الضبابية خلف الفورم */
+    backdrop-filter: blur(10px); 
     -webkit-backdrop-filter: blur(10px);
     padding: 40px;
     border-radius: 15px;
-    /* حدود شفافة لتعزيز التأثير الزجاجي */
+
     border: 1px solid rgba(255, 255, 255, 0.2);
     box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
     width: 100%;
@@ -45,7 +45,6 @@ h2 {
     text-shadow: 0 2px 5px rgba(0,0,0,0.5);
 }
 
-/* تنسيق الحقول */
 .input-group {
     margin-bottom: 15px;
     display: flex;
@@ -59,7 +58,6 @@ label {
     font-size: 14px;
 }
 
-/* تنسيق حقول الإدخال لتكون شفافة أيضاً */
 input[type="text"],
 input[type="email"],
 input[type="password"],
@@ -74,7 +72,7 @@ input[type="tel"] {
     transition: all 0.3s ease;
 }
 
-/* تغيير لون الإطار عند الضغط على الحقل */
+
 input[type="text"]:focus,
 input[type="email"]:focus,
 input[type="password"]:focus,
@@ -84,7 +82,7 @@ input[type="tel"]:focus {
     box-shadow: 0 0 10px rgba(79, 172, 254, 0.5);
 }
 
-/* تغيير لون النص التوضيحي (Placeholder) داخل الحقول */
+
 input::placeholder {
     color: rgba(255, 255, 255, 0.6);
 }
@@ -95,7 +93,7 @@ input::placeholder {
     margin-top: 5px;
 }
 
-/* تنسيق أزرار الاختيار (Radio) */
+
 .radio-group {
     display: flex;
     justify-content: space-between;
@@ -114,7 +112,6 @@ input::placeholder {
     color: #ffffff;
 }
 
-/* تنسيق الشروط والأحكام (Checkbox) */
 .checkbox-group {
     display: flex;
     align-items: center;
@@ -134,18 +131,18 @@ input::placeholder {
 button {
     width: 100%;
     padding: 15px;
-    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); /* لون متدرج */
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
     color: white;
     border: none;
     border-radius: 8px;
     font-size: 18px;
     font-weight: bold;
     cursor: pointer;
-    transition: transform 0.2s, box-shadow 0.2s; /* حركة ناعمة */
+    transition: transform 0.2s, box-shadow 0.2s;
 }
 
 button:hover {
-    /* يتحرك الزر للأعلى قليلاً ويضيء */
+ 
     transform: translateY(-3px);
     box-shadow: 0 10px 20px rgba(0, 242, 254, 0.4);
 }
@@ -154,7 +151,7 @@ button:active {
     transform: translateY(0);
 }
 
-/*تخصيص زر صفحة الدخول   */
+
 .btn-login {
     background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
 }
@@ -163,7 +160,7 @@ button:active {
     box-shadow: 0 10px 20px rgba(56, 249, 215, 0.4);
 }
 
-/* روابط التنقل بين الصفحتين */
+
 .login-link,
 .signup-link {
     text-align: center;
